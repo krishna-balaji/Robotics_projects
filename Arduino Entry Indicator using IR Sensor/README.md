@@ -42,6 +42,12 @@ This project is ideal for **beginners**, **school/college mini-projects**, and l
 | LED short leg (–) | GND |
 
 ---
+### **LED Wiring**
+* Arduino Pin 8 → 220Ω resistor → LED (+)
+* LED (–) → GND
+
+---
+
 ``` cpp
 
 
